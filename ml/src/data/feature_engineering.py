@@ -87,7 +87,11 @@ def create_invoice_features(cleaned_tables):
         suffixes=("_submitter", "_approver")
     )
 
-
+    invoices_copy = invoices_copy.merge(
+            bank_accounts,
+            on="bank_account_id",
+            how="left"
+    )
    
 
     print("vendor_id exists:", "vendor_id" in invoices_copy.columns)
@@ -110,13 +114,23 @@ def create_invoice_features(cleaned_tables):
         "effective_to_approver",
         "effective_from",
         "effective_to",
-        "approved_at"
+        "approved_at",
+        "submitted_at"
     ]
 
     for column in date_columns:
         invoices_copy[column] = pd.to_datetime(
             invoices_copy[column], utc=True
         ).dt.tz_localize(None)
+
+    # Normalize vendor bank account source dates
+    vendor_bank_accounts["effective_from"] = pd.to_datetime(
+        vendor_bank_accounts["effective_from"], utc=True
+    ).dt.tz_localize(None)
+
+    vendor_bank_accounts["effective_to"] = pd.to_datetime(
+        vendor_bank_accounts["effective_to"], utc=True
+    ).dt.tz_localize(None)
     
 
     # 4. Create new features
@@ -138,17 +152,46 @@ def create_invoice_features(cleaned_tables):
 
     # FEATURE 3: Invoice amount exceeding expense category's budget monthly
 
-    invoices_copy = invoices_copy.sort_values("submission_timestamp")
-    invoices_copy["invoice_month"] = invoices_copy["submission_timestamp"].dt.to_period("M")
+    invoices_copy = invoices_copy.sort_values("submitted_at")
+    invoices_copy["invoice_month"] = invoices_copy["submitted_at"].dt.to_period("M")
 
-    grouped_invoice_amounts = (
-        invoices_copy.groupby(["company_id", "category_id", "invoice_month"])
+    invoice_history = (
+    invoices_copy[
+        [
+            "company_id",
+            "invoice_id",
+            "category_id",
+            "invoice_amount",
+            "submitted_at"
+        ]
+    ]
+    .sort_values("submitted_at")
+    .drop_duplicates(
+        subset=["company_id", "invoice_id"],
+        keep="first"
+    )
+    .copy()
+)
+
+    invoice_history["invoice_month"] = (
+        invoice_history["submitted_at"].dt.to_period("M")
     )
 
-    invoices_copy["running_total_by_category"] = grouped_invoice_amounts["invoice_amount"].cumsum()
+    invoices_copy["running_total_by_category"] = invoices_copy.apply(
+        lambda row: invoice_history.loc[
+            (invoice_history["company_id"] == row["company_id"])
+            & (invoice_history["category_id"] == row["category_id"])
+            & (invoice_history["invoice_month"] == row["invoice_month"])
+            & (invoice_history["submitted_at"] < row["submitted_at"])
+            & (invoice_history["invoice_id"] != row["invoice_id"]),
+            "invoice_amount"
+        ].sum(),
+        axis=1
+    )
 
     invoices_copy["exceeds_monthly_category_budget"] = (
-        invoices_copy["running_total_by_category"] > invoices_copy["monthly_budget"]
+        invoices_copy["running_total_by_category"] + invoices_copy["invoice_amount"]
+        > invoices_copy["monthly_budget"]
     )
 
 
@@ -158,30 +201,31 @@ def create_invoice_features(cleaned_tables):
     # FEATURE 4: Employee active status at time of submission
 
     invoices_copy["employee_authorized_at_submission"] = (
-        (invoices_copy["effective_from_submitter"] <= invoices_copy["submission_timestamp"])
+        (invoices_copy["effective_from_submitter"] <= invoices_copy["submitted_at"])
         & (
             invoices_copy["effective_to_submitter"].isna()
-            | (invoices_copy["effective_to_submitter"] >= invoices_copy["submission_timestamp"])
+            | (invoices_copy["effective_to_submitter"] >= invoices_copy["submitted_at"])
         )
-        & (invoices_copy["authorization_status_submitter"] == "ACTIVE")
+        & (invoices_copy["authorization_status_submitter"] == "APPROVED")
     )
 
-    # FEATURE 5: Approval limit exceeded
+    # # FEATURE 5: Approval limit exceeded
 
-    invoices_copy["approval_limit_exceeded"] = (
-        invoices_copy["invoice_amount"] > invoices_copy["approval_limit"]
-    )
+    # invoices_copy["approval_limit_exceeded"] = (
+    #     invoices_copy["invoice_amount"] > invoices_copy["approval_limit"]
+    # )
 
     # FEATURE 6: Vendor Bank Account Validity at Invoice Submission
 
 
-    print(invoices_copy[["effective_from", "effective_to", "submission_timestamp"]].dtypes)
+    print(invoices_copy[["effective_from", "effective_to", "submitted_at"]].dtypes)
 
     invoices_copy["vendor_bank_validity_at_submission"] = (
-        (invoices_copy["effective_from"] <= invoices_copy["submission_timestamp"])
+        (invoices_copy["authorization_status"] == "APPROVED")
+        & (invoices_copy["effective_from"] <= invoices_copy["submitted_at"])
         & (
             invoices_copy["effective_to"].isna()
-            | (invoices_copy["effective_to"] >= invoices_copy["submission_timestamp"])
+            | (invoices_copy["effective_to"] >= invoices_copy["submitted_at"])
         )
     )
 
@@ -191,22 +235,41 @@ def create_invoice_features(cleaned_tables):
 
     invoice_submission_history_copy = cleaned_tables["invoice_submission_history"].copy()
 
-    submission_summary = (
-    invoice_submission_history_copy
+    
+    invoice_submission_history_copy = invoice_submission_history_copy.sort_values(
+        ["company_id", "invoice_id", "submitted_at"]
+    ).copy()
+
+    invoice_submission_history_copy["total_submission_attempts"] = (
+        invoice_submission_history_copy
         .groupby(["company_id", "invoice_id"])
-        .agg(
-            total_submission_attempts=("submission_history_id", "count"),
-            resubmission_count=(
-                "submission_status",
-                lambda status: (status == "RESUBMITTED").sum()
-            )
-        )
-        .reset_index()
+        .cumcount() + 1
     )
+
+    invoice_submission_history_copy["resubmission_count"] = (
+        invoice_submission_history_copy["submission_status"]
+        .eq("RESUBMITTED")
+        .groupby([
+            invoice_submission_history_copy["company_id"],
+            invoice_submission_history_copy["invoice_id"]
+        ])
+        .cumsum()
+    )
+
+    submission_summary = invoice_submission_history_copy[
+        [
+            "company_id",
+            "invoice_id",
+            "submission_history_id",
+            "total_submission_attempts",
+            "resubmission_count"
+        ]
+    ].copy()
+
 
     invoices_copy = invoices_copy.merge(
         submission_summary,
-        on=["company_id", "invoice_id"],
+        on=["company_id", "invoice_id", "submission_history_id"],
         how="left"
     )
 
@@ -220,16 +283,41 @@ def create_invoice_features(cleaned_tables):
             invoices_copy["effective_to_approver"].isna()
             | (invoices_copy["effective_to_approver"] >= invoices_copy["approved_at"])
         )
-        & (invoices_copy["authorization_status_approver"] == "ACTIVE")
+        & (invoices_copy["authorization_status_approver"] == "APPROVED")
     )
+
+
 
     # FEATURE 9: Vendor Average Invoice Amount
 
-    invoices_copy = invoices_copy.sort_values("submission_timestamp")
+    invoices_copy = invoices_copy.sort_values("submitted_at")
 
-    invoices_copy["vendor_average_invoice_amount"] = (
-        invoices_copy.groupby(["company_id", "vendor_id"])["invoice_amount"]
-        .transform(lambda amounts: amounts.expanding().mean().shift(1))
+    vendor_invoice_history = (
+        invoices_copy[
+            [
+                "company_id",
+                "invoice_id",
+                "vendor_id",
+                "invoice_amount",
+                "submitted_at"
+            ]
+        ]
+        .drop_duplicates(
+            subset=["company_id", "invoice_id"],
+            keep="first"
+        )
+        .copy()
+    )
+
+    invoices_copy["vendor_average_invoice_amount"] = invoices_copy.apply(
+        lambda row: vendor_invoice_history.loc[
+            (vendor_invoice_history["company_id"] == row["company_id"])
+            & (vendor_invoice_history["vendor_id"] == row["vendor_id"])
+            & (vendor_invoice_history["submitted_at"] < row["submitted_at"])
+            & (vendor_invoice_history["invoice_id"] != row["invoice_id"]),
+            "invoice_amount"
+        ].mean(),
+        axis=1
     )
 
     # FEATURE 10: Vendor Amount Deviation
@@ -240,46 +328,63 @@ def create_invoice_features(cleaned_tables):
     ) * 100
 
 
-    # FEATURE 11: Vendor Invoice Frequency Per Month
+   # FEATURE 11: Vendor Invoice Frequency Per Month
 
-    vendor_invoice_frequency = (
-        invoices_copy
-        .groupby(["company_id", "vendor_id", "invoice_month"])
-        .agg(
-            vendor_invoice_frequency=("invoice_id", "count")
+    vendor_invoice_history = (
+        invoices_copy[
+            [
+                "company_id",
+                "invoice_id",
+                "vendor_id",
+                "invoice_month",
+                "submitted_at"
+            ]
+        ]
+        .sort_values("submitted_at")
+        .drop_duplicates(
+            subset=["company_id", "invoice_id"],
+            keep="first"
         )
-        .reset_index()
+        .copy()
     )
 
-    invoices_copy = invoices_copy.merge(
-        vendor_invoice_frequency,
-        on=["company_id", "vendor_id", "invoice_month"],
-        how="left"
+    invoices_copy["vendor_invoice_frequency"] = invoices_copy.apply(
+        lambda row: (
+            (
+                (vendor_invoice_history["company_id"] == row["company_id"])
+                & (vendor_invoice_history["vendor_id"] == row["vendor_id"])
+                & (vendor_invoice_history["invoice_month"] == row["invoice_month"])
+                & (vendor_invoice_history["submitted_at"] < row["submitted_at"])
+                & (vendor_invoice_history["invoice_id"] != row["invoice_id"])
+            ).sum()
+        ),
+        axis=1
     )
 
 
-    # FEATURE 12: Bank Account Change Recency
+    # FEATURE 12: Bank Account Relationship Age
 
-    invoices_copy["bank_account_change_recency"] = (
-        invoices_copy["submission_timestamp"] - invoices_copy["effective_from"]
+    invoices_copy["bank_account_relationship_age"] = (
+        invoices_copy["submitted_at"] - invoices_copy["effective_from"]
     ).dt.days
 
     # FEATURE 13: Shared Bank Account Count
 
-    shared_bank_account_count = (
-            invoices_copy
-            .groupby(["company_id", "bank_account_id"])
-            .agg(
-                shared_bank_account_count=("vendor_id", "nunique")
-            )
-            .reset_index()
+    invoices_copy["shared_bank_account_count"] = invoices_copy.apply(
+        lambda row: vendor_bank_accounts.loc[
+            (vendor_bank_accounts["company_id"] == row["company_id"])
+            & (vendor_bank_accounts["bank_account_id"] == row["bank_account_id"])
+            & (vendor_bank_accounts["effective_from"] <= row["submitted_at"])
+            & (
+                vendor_bank_accounts["effective_to"].isna()
+                | (vendor_bank_accounts["effective_to"] >= row["submitted_at"])
+            ),
+            "vendor_id"
+        ].nunique(),
+        axis=1
     )
 
-    invoices_copy = invoices_copy.merge(
-            shared_bank_account_count,
-            on=["company_id", "bank_account_id"],
-            how="left"
-        )
+    
     
 
     # FEATURE 14 : Purchase Order Amount Deviation
