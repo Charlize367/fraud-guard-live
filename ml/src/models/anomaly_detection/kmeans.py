@@ -1,3 +1,12 @@
+# Algorithm: K-means clustering
+# Number of clusters: 3 (provisional)
+# Features: 11
+# Dataset: 500 unique invoices
+# Anomaly method: distance from assigned centroid
+# Threshold: 95th percentile, calculated separately per cluster
+# Flagged invoices: 27 (5.4%)
+# Silhouette score for K=3: approximately 0.301
+
 # 1. Imports
 import pandas as pd
 import numpy as np
@@ -353,3 +362,5 @@ def visualize_clusters(evaluation, anomaly_results):
     plt.title("K-means Clusters with Anomaly Detection")
     plt.legend()
     plt.show()
+
+

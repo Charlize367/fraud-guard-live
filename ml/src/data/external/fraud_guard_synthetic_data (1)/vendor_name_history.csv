@@ -1,0 +1,37 @@
+vendor_name_history_id,vendor_id,vendor_name,effective_from,effective_to,recorded_at,changed_by_employee_id,change_reason
+1,65,Redwood Software Inc,2024-08-08 00:00:00+00,2025-10-12 00:00:00+00,2024-08-08 00:00:00+00,,
+2,65,Vertex Energy Inc,2025-10-12 00:00:00+00,,2025-10-12 00:00:00+00,12,Legal name change - registry document on file
+3,75,Ironwood Office Co,2016-09-29 00:00:00+00,2025-09-19 00:00:00+00,2016-09-29 00:00:00+00,,
+4,75,Keystone Facility Inc,2025-09-19 00:00:00+00,,2025-09-19 00:00:00+00,11,Legal name change - registry document on file
+5,145,Juniper Hardware Trading,2017-11-16 00:00:00+00,2026-03-24 00:00:00+00,2017-11-16 00:00:00+00,,
+6,145,Lumen Fabrication Trading,2026-03-24 00:00:00+00,,2026-03-24 00:00:00+00,10,Legal name change - registry document on file
+7,164,Cobalt Maintenance LLC,2017-04-25 00:00:00+00,2026-04-10 00:00:00+00,2017-04-25 00:00:00+00,,
+8,164,Summit Consulting Ltd,2026-04-10 00:00:00+00,,2026-04-10 00:00:00+00,9,Legal name change - registry document on file
+9,216,Northstar Digital Ltd,2022-09-03 00:00:00+00,2026-04-10 00:00:00+00,2022-09-03 00:00:00+00,,
+10,216,Nimbus Cleaning Trading,2026-04-10 00:00:00+00,,2026-04-10 00:00:00+00,28,Legal name change - registry document on file
+11,254,Ironwood Cleaning Inc,2020-03-03 00:00:00+00,2026-03-14 00:00:00+00,2020-03-03 00:00:00+00,,
+12,254,Orion Fabrication Supply,2026-03-14 00:00:00+00,,2026-03-14 00:00:00+00,30,Legal name change - registry document on file
+13,268,Onyx Staffing Co,2018-11-13 00:00:00+00,2026-03-20 00:00:00+00,2018-11-13 00:00:00+00,,
+14,268,Ironwood Print LLC,2026-03-20 00:00:00+00,,2026-03-20 00:00:00+00,29,Legal name change - registry document on file
+15,320,Zenith Cleaning Co,2020-02-20 00:00:00+00,2025-05-05 00:00:00+00,2020-02-20 00:00:00+00,,
+16,320,Horizon Maintenance Trading,2025-05-05 00:00:00+00,,2025-05-05 00:00:00+00,28,Legal name change - registry document on file
+17,325,Lumen Industrial Co,2018-10-28 00:00:00+00,2025-12-28 00:00:00+00,2018-10-28 00:00:00+00,,
+18,325,Zenith Print Ltd,2025-12-28 00:00:00+00,,2025-12-28 00:00:00+00,30,Legal name change - registry document on file
+19,343,Kestrel Packaging Supply,2019-12-12 00:00:00+00,2025-10-10 00:00:00+00,2019-12-12 00:00:00+00,,
+20,343,Juniper Security Services,2025-10-10 00:00:00+00,,2025-10-10 00:00:00+00,31,Legal name change - registry document on file
+21,347,Apex Power Inc,2022-04-24 00:00:00+00,2025-02-27 00:00:00+00,2022-04-24 00:00:00+00,,
+22,347,Nimbus Systems Ltd,2025-02-27 00:00:00+00,,2025-02-27 00:00:00+00,29,Legal name change - registry document on file
+23,360,Vertex Telecom LLC,2025-09-21 00:00:00+00,2026-06-26 00:00:00+00,2025-09-21 00:00:00+00,,
+24,360,Keystone Software LLC,2026-06-26 00:00:00+00,,2026-06-26 00:00:00+00,31,Legal name change - registry document on file
+25,408,Nimbus Media LLC,2020-02-01 00:00:00+00,2026-04-02 00:00:00+00,2020-02-01 00:00:00+00,,
+26,408,Evergreen Hardware LLC,2026-04-02 00:00:00+00,,2026-04-02 00:00:00+00,48,Legal name change - registry document on file
+27,493,Horizon Digital LLC,2024-11-04 00:00:00+00,2025-07-13 00:00:00+00,2024-11-04 00:00:00+00,,
+28,493,Orion Staffing Co,2025-07-13 00:00:00+00,,2025-07-13 00:00:00+00,50,Legal name change - registry document on file
+29,505,Maple Staffing Group,2021-08-19 00:00:00+00,2025-03-11 00:00:00+00,2021-08-19 00:00:00+00,,
+30,505,Nimbus Logistics Inc,2025-03-11 00:00:00+00,,2025-03-11 00:00:00+00,48,Legal name change - registry document on file
+31,528,Harbor Industrial Co,2022-12-08 00:00:00+00,2025-04-11 00:00:00+00,2022-12-08 00:00:00+00,,
+32,528,Northstar Telecom Ltd,2025-04-11 00:00:00+00,,2025-04-11 00:00:00+00,48,Legal name change - registry document on file
+33,577,Lumen Security Inc,2025-07-06 00:00:00+00,2025-12-04 00:00:00+00,2025-07-06 00:00:00+00,,
+34,577,Granite Consulting LLC,2025-12-04 00:00:00+00,,2025-12-04 00:00:00+00,48,Legal name change - registry document on file
+35,607,Summit Facility Co,2016-06-28 00:00:00+00,2025-02-27 00:00:00+00,2016-06-28 00:00:00+00,,
+36,607,PIONEER PRINT TRADING,2025-02-27 00:00:00+00,,2025-02-27 00:00:00+00,29,Legal name change - registry document on file

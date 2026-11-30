@@ -1,0 +1,19 @@
+authorization_history_id,employee_id,authorization_role,approval_limit,approval_currency,effective_from,effective_to,changed_by_employee_id,authorization_status
+1,13,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+2,14,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+3,15,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+4,16,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+5,17,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+6,18,Finance Director,1000000,USD,2024-06-01 00:00:00+00,,,APPROVED
+7,32,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+8,33,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+9,34,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+10,35,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+11,36,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+12,37,Finance Director,1000000,USD,2024-06-01 00:00:00+00,,,APPROVED
+13,51,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+14,52,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+15,53,Finance Supervisor,20000,USD,2024-06-01 00:00:00+00,,,APPROVED
+16,54,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+17,55,Finance Manager,100000,USD,2024-06-01 00:00:00+00,,,APPROVED
+18,56,Finance Director,1000000,USD,2024-06-01 00:00:00+00,,,APPROVED

@@ -1,0 +1,25 @@
+category_id,company_id,category_name,monthly_budget,budget_currency
+1,1,IT Equipment,969300.0,USD
+2,1,Office Supplies,324100.0,USD
+3,1,Transportation,1527100.0,USD
+4,1,Professional Services,688600.0,USD
+5,1,Facilities & Maintenance,574900.0,USD
+6,1,Marketing,563600.0,USD
+7,1,Utilities,389800.0,USD
+8,1,Raw Materials,2504700.0,USD
+9,2,IT Equipment,2530500.0,USD
+10,2,Office Supplies,278100.0,USD
+11,2,Transportation,823100.0,USD
+12,2,Professional Services,1175200.0,USD
+13,2,Facilities & Maintenance,791100.0,USD
+14,2,Marketing,855500.0,USD
+15,2,Utilities,518400.0,USD
+16,2,Raw Materials,1912100.0,USD
+17,3,IT Equipment,1092200.0,USD
+18,3,Office Supplies,402200.0,USD
+19,3,Transportation,325300.0,USD
+20,3,Professional Services,549800.0,USD
+21,3,Facilities & Maintenance,469300.0,USD
+22,3,Marketing,914200.0,USD
+23,3,Utilities,237200.0,USD
+24,3,Raw Materials,1674600.0,USD

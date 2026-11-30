@@ -1,0 +1,739 @@
+vendor_bank_account_id,vendor_id,bank_account_id,effective_from,effective_to,authorization_status,changed_by_employee_id,authorized_by_employee_id,change_reason
+1,1,1,2015-03-22 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+2,2,2,2018-03-15 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+3,3,3,2024-04-08 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+4,4,4,2023-06-19 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+5,5,5,2022-06-15 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+6,6,6,2020-02-27 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+7,7,7,2015-07-09 00:00:00+00,2025-06-23 11:44:32+00,APPROVED,9,16,Initial vendor onboarding
+8,7,648,2025-06-23 11:44:32+00,,APPROVED,6,17,Bank details updated per emailed request
+9,8,8,2016-08-25 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+10,9,9,2020-04-28 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+11,10,10,2015-11-25 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+12,11,11,2021-07-29 00:00:00+00,2025-11-27 12:19:30+00,APPROVED,10,17,Initial vendor onboarding
+13,11,678,2025-11-27 12:19:30+00,,PENDING,7,,Bank details updated per emailed request
+14,12,12,2016-05-25 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+15,13,13,2019-06-03 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+16,14,1,2024-02-02 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+17,15,14,2020-01-16 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+18,16,15,2020-11-30 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+19,17,16,2016-05-04 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+20,18,17,2020-11-13 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+21,19,18,2025-03-11 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+22,20,19,2019-03-30 00:00:00+00,2026-01-25 06:19:00+00,APPROVED,10,17,Initial vendor onboarding
+23,20,649,2026-01-25 06:19:00+00,,APPROVED,4,16,Bank details updated per emailed request
+24,21,20,2025-08-24 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+25,22,21,2022-12-09 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+26,23,22,2018-12-25 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+27,24,23,2020-02-24 00:00:00+00,2025-12-28 09:20:57+00,APPROVED,9,17,Initial vendor onboarding
+28,24,657,2025-12-28 09:20:57+00,,APPROVED,7,17,Bank details updated per emailed request
+29,25,24,2022-10-08 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+30,26,25,2022-05-24 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+31,27,26,2017-12-27 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+32,28,27,2017-03-12 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+33,29,28,2020-04-16 00:00:00+00,2025-11-21 19:02:54+00,APPROVED,10,17,Initial vendor onboarding
+34,29,585,2025-11-21 19:02:54+00,,APPROVED,9,18,Vendor notified new bank details - verified by callback
+35,30,29,2025-04-13 00:00:00+00,2025-10-21 12:32:36+00,APPROVED,9,17,Initial vendor onboarding
+36,30,586,2025-10-21 12:32:36+00,,APPROVED,10,17,Vendor notified new bank details - verified by callback
+37,31,30,2025-08-19 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+38,32,31,2023-08-17 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+39,33,32,2017-04-22 00:00:00+00,2026-06-26 08:53:17+00,APPROVED,12,16,Initial vendor onboarding
+40,33,667,2026-06-26 08:53:17+00,,APPROVED,3,16,Bank details updated per emailed request
+41,34,33,2025-12-27 00:00:00+00,2026-05-11 14:33:55+00,APPROVED,11,16,Initial vendor onboarding
+42,34,587,2026-05-11 14:33:55+00,,APPROVED,9,16,Vendor notified new bank details - verified by callback
+43,35,34,2016-09-23 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+44,36,35,2016-07-24 00:00:00+00,2025-04-16 10:16:57+00,APPROVED,10,17,Initial vendor onboarding
+45,36,638,2025-04-16 10:16:57+00,,PENDING,7,,Bank details updated per emailed request
+46,37,36,2015-12-10 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+47,38,37,2021-12-28 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+48,39,38,2016-12-19 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+49,40,39,2015-11-24 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+50,41,40,2023-06-15 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+51,42,41,2016-10-11 00:00:00+00,2025-07-10 10:53:02+00,APPROVED,11,16,Initial vendor onboarding
+52,42,679,2025-07-10 10:53:02+00,,APPROVED,4,17,Bank details updated per emailed request
+53,43,42,2019-11-26 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+54,44,43,2020-04-13 00:00:00+00,2025-05-20 15:45:44+00,APPROVED,12,17,Initial vendor onboarding
+55,44,658,2025-05-20 15:45:44+00,,APPROVED,7,17,Bank details updated per emailed request
+56,45,24,2019-05-18 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+57,46,44,2020-04-02 00:00:00+00,2026-07-05 16:01:39+00,APPROVED,12,17,Initial vendor onboarding
+58,46,654,2026-07-05 16:01:39+00,,APPROVED,4,16,Bank details updated per emailed request
+59,47,45,2020-11-21 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+60,48,46,2017-06-19 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+61,49,47,2025-11-20 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+62,50,48,2022-08-23 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+63,51,49,2021-01-16 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+64,52,50,2016-10-05 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+65,53,51,2024-01-21 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+66,54,52,2015-05-08 00:00:00+00,2026-09-25 14:11:25+00,APPROVED,10,16,Initial vendor onboarding
+67,54,588,2026-09-25 14:11:25+00,,APPROVED,9,18,Vendor notified new bank details - verified by callback
+68,55,53,2026-01-25 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+69,56,54,2021-07-22 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+70,57,55,2021-05-22 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+71,58,56,2025-03-01 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+72,59,57,2025-04-30 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+73,60,58,2018-12-21 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+74,61,59,2018-07-03 00:00:00+00,2025-10-27 10:08:48+00,APPROVED,12,16,Initial vendor onboarding
+75,61,626,2025-10-27 10:08:48+00,,APPROVED,2,16,Bank details updated per emailed request
+76,62,60,2023-06-20 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+77,63,61,2015-08-01 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+78,64,62,2021-01-25 00:00:00+00,2025-04-06 07:53:23+00,APPROVED,9,16,Initial vendor onboarding
+79,64,628,2025-04-06 07:53:23+00,,APPROVED,3,16,Bank details updated per emailed request
+80,65,63,2024-08-08 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+81,66,64,2015-05-12 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+82,67,65,2022-12-03 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+83,68,66,2019-05-18 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+84,69,67,2017-03-09 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+85,70,68,2025-07-28 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+86,71,69,2020-04-22 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+87,72,70,2023-03-21 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+88,73,71,2025-08-21 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+89,74,72,2016-06-22 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+90,75,73,2016-09-29 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+91,76,43,2025-10-04 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+92,77,74,2023-03-21 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+93,78,75,2016-05-26 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+94,79,76,2026-06-23 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+95,80,77,2017-06-16 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+96,81,78,2021-04-25 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+97,82,79,2016-04-13 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+98,83,80,2022-12-23 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+99,84,81,2017-11-02 00:00:00+00,2025-06-20 14:30:23+00,APPROVED,12,17,Initial vendor onboarding
+100,84,664,2025-06-20 14:30:23+00,,APPROVED,8,17,Bank details updated per emailed request
+101,85,82,2026-05-20 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+102,86,83,2020-04-24 00:00:00+00,2025-12-19 11:13:43+00,APPROVED,10,16,Initial vendor onboarding
+103,86,589,2025-12-19 11:13:43+00,,APPROVED,11,17,Vendor notified new bank details - verified by callback
+104,87,84,2015-11-17 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+105,88,85,2017-06-18 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+106,89,86,2021-02-05 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+107,90,87,2022-03-18 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+108,91,88,2019-04-26 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+109,92,89,2022-04-02 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+110,93,90,2024-01-21 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+111,94,91,2016-10-07 00:00:00+00,2025-07-05 12:03:45+00,APPROVED,12,16,Initial vendor onboarding
+112,94,590,2025-07-05 12:03:45+00,,APPROVED,12,16,Vendor notified new bank details - verified by callback
+113,95,92,2025-01-07 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+114,96,93,2020-06-07 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+115,97,29,2017-01-04 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+116,98,94,2022-01-31 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+117,99,95,2018-10-12 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+118,100,96,2015-05-09 00:00:00+00,2026-07-11 07:57:34+00,APPROVED,10,16,Initial vendor onboarding
+119,100,591,2026-07-11 07:57:34+00,,APPROVED,9,16,Vendor notified new bank details - verified by callback
+120,101,11,2022-08-04 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+121,102,97,2015-03-23 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+122,103,98,2015-01-12 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+123,104,99,2019-02-18 00:00:00+00,2025-10-25 11:12:32+00,APPROVED,10,17,Initial vendor onboarding
+124,104,592,2025-10-25 11:12:32+00,,APPROVED,12,18,Vendor notified new bank details - verified by callback
+125,105,100,2018-08-11 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+126,106,101,2023-04-01 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+127,107,102,2025-05-16 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+128,108,103,2024-12-08 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+129,109,104,2023-08-10 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+130,110,105,2016-06-02 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+131,111,106,2017-08-02 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+132,112,107,2018-07-20 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+133,113,108,2019-09-02 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+134,114,109,2026-04-22 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+135,115,110,2022-01-31 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+136,116,111,2025-06-29 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+137,117,112,2026-04-03 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+138,118,113,2018-10-07 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+139,119,114,2025-11-23 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+140,120,115,2017-08-19 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+141,121,116,2025-06-27 00:00:00+00,2025-10-09 11:56:36+00,APPROVED,9,17,Initial vendor onboarding
+142,121,680,2025-10-09 11:56:36+00,,APPROVED,3,16,Bank details updated per emailed request
+143,122,117,2019-09-04 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+144,123,118,2025-03-16 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+145,124,119,2018-10-19 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+146,125,120,2016-01-05 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+147,126,121,2025-01-31 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+148,127,122,2021-06-26 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+149,128,123,2025-09-09 00:00:00+00,2026-01-07 07:26:58+00,APPROVED,9,17,Initial vendor onboarding
+150,128,622,2026-01-07 07:26:58+00,,APPROVED,4,17,Bank details updated per emailed request
+151,129,124,2017-07-19 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+152,130,125,2019-06-10 00:00:00+00,2026-08-10 05:37:50+00,APPROVED,11,16,Initial vendor onboarding
+153,130,668,2026-08-10 05:37:50+00,,PENDING,6,,Bank details updated per emailed request
+154,131,126,2020-02-29 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+155,132,127,2025-07-31 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+156,133,128,2021-09-01 00:00:00+00,2026-07-19 16:09:11+00,APPROVED,12,17,Initial vendor onboarding
+157,133,660,2026-07-19 16:09:11+00,,APPROVED,5,16,Bank details updated per emailed request
+158,134,129,2024-02-02 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+159,135,130,2026-05-09 00:00:00+00,,APPROVED,9,16,Initial vendor onboarding
+160,136,131,2020-05-15 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+161,137,132,2020-01-03 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+162,138,133,2016-10-15 00:00:00+00,2025-10-27 12:54:44+00,APPROVED,9,16,Initial vendor onboarding
+163,138,635,2025-10-27 12:54:44+00,,APPROVED,5,17,Bank details updated per emailed request
+164,139,134,2025-05-30 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+165,140,135,2026-03-01 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+166,141,136,2024-11-22 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+167,142,137,2015-11-20 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+168,143,138,2017-03-01 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+169,144,139,2021-01-26 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+170,145,140,2017-11-16 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+171,146,141,2025-04-25 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+172,147,142,2024-05-22 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+173,148,143,2026-06-13 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+174,149,144,2021-06-13 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+175,150,145,2026-02-27 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+176,151,146,2018-06-03 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+177,152,147,2019-03-07 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+178,153,148,2016-02-17 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+179,154,149,2023-09-30 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+180,155,150,2017-02-05 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+181,156,151,2017-06-27 00:00:00+00,2026-02-06 13:35:22+00,APPROVED,9,16,Initial vendor onboarding
+182,156,593,2026-02-06 13:35:22+00,,APPROVED,12,18,Vendor notified new bank details - verified by callback
+183,157,152,2024-11-05 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+184,158,153,2019-08-11 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+185,159,154,2023-02-25 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+186,160,155,2016-10-11 00:00:00+00,2026-09-19 17:15:54+00,APPROVED,9,17,Initial vendor onboarding
+187,160,594,2026-09-19 17:15:54+00,,APPROVED,9,18,Vendor notified new bank details - verified by callback
+188,161,156,2021-10-21 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+189,162,157,2021-11-19 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+190,163,158,2022-05-07 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+191,164,159,2017-04-25 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+192,165,160,2025-10-22 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+193,166,161,2023-02-14 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+194,167,162,2017-09-27 00:00:00+00,2025-05-27 18:43:18+00,APPROVED,9,16,Initial vendor onboarding
+195,167,683,2025-05-27 18:43:18+00,,PENDING,2,,Bank details updated per emailed request
+196,168,163,2021-07-28 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+197,169,164,2016-01-06 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+198,170,165,2016-10-17 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+199,171,166,2019-11-30 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+200,172,167,2019-05-13 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+201,173,168,2015-09-04 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+202,174,169,2020-11-22 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+203,175,170,2018-04-20 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+204,176,171,2025-12-04 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+205,177,172,2020-03-25 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+206,178,173,2019-12-28 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+207,179,174,2015-01-26 00:00:00+00,2025-06-11 11:42:36+00,APPROVED,10,17,Initial vendor onboarding
+208,179,633,2025-06-11 11:42:36+00,,APPROVED,8,17,Bank details updated per emailed request
+209,180,175,2015-04-23 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+210,181,176,2023-01-23 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+211,182,177,2026-01-02 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+212,183,178,2021-01-08 00:00:00+00,2026-03-03 17:38:35+00,APPROVED,9,16,Initial vendor onboarding
+213,183,659,2026-03-03 17:38:35+00,,APPROVED,4,16,Bank details updated per emailed request
+214,184,179,2023-05-16 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+215,185,180,2016-08-11 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+216,186,181,2023-02-12 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+217,187,182,2023-12-28 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+218,188,170,2019-05-26 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+219,189,183,2021-03-19 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+220,190,184,2021-06-13 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+221,191,185,2021-09-27 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+222,192,186,2023-10-11 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+223,193,187,2024-11-25 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+224,194,188,2022-07-31 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+225,195,189,2016-01-03 00:00:00+00,2026-01-10 13:51:33+00,APPROVED,11,16,Initial vendor onboarding
+226,195,669,2026-01-10 13:51:33+00,,APPROVED,5,16,Bank details updated per emailed request
+227,196,190,2017-07-02 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+228,197,191,2023-05-01 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+229,198,192,2017-04-05 00:00:00+00,,APPROVED,10,16,Initial vendor onboarding
+230,199,35,2020-01-23 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+231,200,193,2023-05-28 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+232,201,194,2019-05-12 00:00:00+00,2026-04-15 09:09:44+00,APPROVED,29,35,Initial vendor onboarding
+233,201,632,2026-04-15 09:09:44+00,,APPROVED,27,36,Bank details updated per emailed request
+234,202,195,2025-12-29 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+235,203,196,2025-03-08 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+236,204,197,2019-10-31 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+237,205,198,2023-02-17 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+238,206,199,2024-02-04 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+239,207,200,2023-07-24 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+240,208,201,2025-10-26 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+241,209,202,2025-09-18 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+242,210,203,2023-07-07 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+243,211,204,2025-09-07 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+244,212,205,2023-03-18 00:00:00+00,2026-01-25 13:12:24+00,APPROVED,28,35,Initial vendor onboarding
+245,212,595,2026-01-25 13:12:24+00,,APPROVED,29,36,Vendor notified new bank details - verified by callback
+246,213,206,2019-11-09 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+247,214,207,2025-12-11 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+248,215,208,2016-06-25 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+249,216,209,2022-09-03 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+250,217,202,2016-06-06 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+251,218,210,2019-05-08 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+252,219,211,2021-05-22 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+253,220,212,2025-03-04 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+254,221,213,2017-04-22 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+255,222,214,2025-04-02 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+256,223,215,2019-10-05 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+257,224,216,2024-07-22 00:00:00+00,2025-10-02 11:43:46+00,APPROVED,30,35,Initial vendor onboarding
+258,224,670,2025-10-02 11:43:46+00,,PENDING,21,,Bank details updated per emailed request
+259,225,217,2023-12-18 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+260,226,218,2019-01-10 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+261,227,219,2025-09-24 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+262,228,220,2015-09-04 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+263,229,221,2026-01-29 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+264,230,222,2025-09-01 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+265,231,223,2025-12-16 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+266,232,224,2022-07-23 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+267,233,223,2016-05-19 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+268,234,225,2020-08-11 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+269,235,226,2018-04-09 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+270,236,227,2023-09-06 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+271,237,228,2026-04-08 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+272,238,229,2024-10-18 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+273,239,230,2021-08-28 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+274,240,231,2017-07-02 00:00:00+00,2025-11-21 16:33:15+00,APPROVED,31,35,Initial vendor onboarding
+275,240,674,2025-11-21 16:33:15+00,,APPROVED,24,35,Bank details updated per emailed request
+276,241,232,2019-05-15 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+277,242,233,2019-12-19 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+278,243,234,2019-04-22 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+279,244,235,2025-07-18 00:00:00+00,2025-12-26 08:28:52+00,APPROVED,29,35,Initial vendor onboarding
+280,244,596,2025-12-26 08:28:52+00,,APPROVED,29,36,Vendor notified new bank details - verified by callback
+281,245,236,2021-11-29 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+282,246,237,2025-09-20 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+283,247,238,2015-06-19 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+284,248,239,2024-10-17 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+285,249,240,2019-06-19 00:00:00+00,2026-07-23 11:11:43+00,APPROVED,29,35,Initial vendor onboarding
+286,249,597,2026-07-23 11:11:43+00,,APPROVED,29,36,Vendor notified new bank details - verified by callback
+287,250,241,2020-11-19 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+288,251,242,2019-01-19 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+289,252,243,2025-09-25 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+290,253,244,2024-04-21 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+291,254,245,2020-03-03 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+292,255,246,2022-11-11 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+293,256,247,2026-01-29 00:00:00+00,2026-06-06 12:31:39+00,APPROVED,31,35,Initial vendor onboarding
+294,256,598,2026-06-06 12:31:39+00,,APPROVED,31,37,Vendor notified new bank details - verified by callback
+295,257,248,2018-12-25 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+296,258,249,2023-08-05 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+297,259,250,2026-06-15 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+298,260,251,2025-08-22 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+299,261,252,2025-08-28 00:00:00+00,2026-06-08 07:01:49+00,APPROVED,30,35,Initial vendor onboarding
+300,261,621,2026-06-08 07:01:49+00,,APPROVED,23,36,Bank details updated per emailed request
+301,262,253,2021-09-19 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+302,263,254,2025-10-07 00:00:00+00,2026-01-22 17:41:42+00,APPROVED,30,36,Initial vendor onboarding
+303,263,599,2026-01-22 17:41:42+00,,APPROVED,28,35,Vendor notified new bank details - verified by callback
+304,264,255,2024-02-29 00:00:00+00,2025-07-22 09:50:47+00,APPROVED,28,36,Initial vendor onboarding
+305,264,600,2025-07-22 09:50:47+00,,APPROVED,30,37,Vendor notified new bank details - verified by callback
+306,265,256,2026-03-12 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+307,266,257,2026-04-14 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+308,267,258,2017-04-03 00:00:00+00,2026-09-15 13:32:08+00,APPROVED,31,36,Initial vendor onboarding
+309,267,677,2026-09-15 13:32:08+00,,APPROVED,23,35,Bank details updated per emailed request
+310,268,259,2018-11-13 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+311,269,260,2019-02-18 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+312,270,261,2017-03-09 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+313,271,262,2019-04-25 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+314,272,263,2020-08-09 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+315,273,264,2018-01-06 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+316,274,265,2024-09-16 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+317,275,266,2019-06-06 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+318,276,267,2017-06-04 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+319,277,268,2019-01-18 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+320,278,269,2015-05-24 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+321,279,270,2024-07-22 00:00:00+00,2026-02-18 07:52:23+00,APPROVED,31,35,Initial vendor onboarding
+322,279,637,2026-02-18 07:52:23+00,,PENDING,25,,Bank details updated per emailed request
+323,280,271,2022-05-24 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+324,281,272,2025-06-26 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+325,282,273,2017-07-12 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+326,283,274,2025-06-28 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+327,284,275,2019-10-24 00:00:00+00,2026-09-14 14:04:30+00,APPROVED,28,36,Initial vendor onboarding
+328,284,601,2026-09-14 14:04:30+00,,APPROVED,29,36,Vendor notified new bank details - verified by callback
+329,285,276,2021-12-17 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+330,286,277,2017-01-04 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+331,287,278,2024-12-27 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+332,288,279,2025-08-14 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+333,289,280,2025-04-26 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+334,290,281,2020-04-02 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+335,291,282,2017-07-03 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+336,292,283,2025-05-03 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+337,293,284,2018-06-19 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+338,294,285,2025-07-18 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+339,295,256,2026-06-12 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+340,296,286,2017-01-28 00:00:00+00,2026-04-09 10:22:19+00,APPROVED,31,35,Initial vendor onboarding
+341,296,602,2026-04-09 10:22:19+00,,APPROVED,30,37,Vendor notified new bank details - verified by callback
+342,297,287,2024-02-06 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+343,298,288,2020-06-12 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+344,299,289,2020-08-15 00:00:00+00,2026-03-09 13:17:10+00,APPROVED,31,36,Initial vendor onboarding
+345,299,650,2026-03-09 13:17:10+00,,APPROVED,25,35,Bank details updated per emailed request
+346,300,290,2026-04-15 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+347,301,291,2016-08-24 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+348,302,292,2016-08-25 00:00:00+00,2025-11-05 07:41:57+00,APPROVED,31,36,Initial vendor onboarding
+349,302,641,2025-11-05 07:41:57+00,,APPROVED,22,35,Bank details updated per emailed request
+350,303,293,2020-07-02 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+351,304,294,2020-12-06 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+352,305,295,2016-10-30 00:00:00+00,2026-04-29 13:02:48+00,APPROVED,31,35,Initial vendor onboarding
+353,305,647,2026-04-29 13:02:48+00,,APPROVED,25,35,Bank details updated per emailed request
+354,306,296,2024-06-09 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+355,307,297,2024-12-08 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+356,308,298,2019-02-19 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+357,309,299,2020-01-17 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+358,310,300,2020-02-15 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+359,311,301,2021-08-10 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+360,312,302,2025-03-08 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+361,313,303,2020-11-18 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+362,314,304,2022-08-31 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+363,315,305,2016-09-09 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+364,316,306,2016-09-05 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+365,317,307,2016-07-21 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+366,318,308,2016-05-07 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+367,319,309,2023-08-10 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+368,320,310,2020-02-20 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+369,321,311,2023-10-05 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+370,322,312,2026-01-31 00:00:00+00,2026-05-04 13:17:53+00,APPROVED,28,35,Initial vendor onboarding
+371,322,651,2026-05-04 13:17:53+00,,PENDING,21,,Bank details updated per emailed request
+372,323,313,2023-02-07 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+373,324,314,2016-10-04 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+374,325,315,2018-10-28 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+375,326,316,2015-05-20 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+376,327,317,2022-09-23 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+377,328,318,2017-10-15 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+378,329,319,2020-04-10 00:00:00+00,2025-04-10 09:25:06+00,APPROVED,31,36,Initial vendor onboarding
+379,329,643,2025-04-10 09:25:06+00,,PENDING,25,,Bank details updated per emailed request
+380,330,320,2019-03-21 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+381,331,321,2016-12-14 00:00:00+00,2026-05-27 08:31:46+00,APPROVED,30,35,Initial vendor onboarding
+382,331,603,2026-05-27 08:31:46+00,,APPROVED,28,37,Vendor notified new bank details - verified by callback
+383,332,322,2015-11-07 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+384,333,323,2024-11-10 00:00:00+00,2025-05-11 08:51:10+00,APPROVED,28,36,Initial vendor onboarding
+385,333,671,2025-05-11 08:51:10+00,,PENDING,25,,Bank details updated per emailed request
+386,334,324,2025-12-23 00:00:00+00,2026-07-21 17:30:53+00,APPROVED,30,36,Initial vendor onboarding
+387,334,640,2026-07-21 17:30:53+00,,PENDING,23,,Bank details updated per emailed request
+388,335,325,2023-07-23 00:00:00+00,2025-06-06 14:29:50+00,APPROVED,29,35,Initial vendor onboarding
+389,335,604,2025-06-06 14:29:50+00,,APPROVED,31,36,Vendor notified new bank details - verified by callback
+390,336,326,2026-03-02 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+391,337,327,2015-09-07 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+392,338,328,2022-05-23 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+393,339,329,2016-03-21 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+394,340,330,2025-06-15 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+395,341,331,2021-05-09 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+396,342,205,2017-08-05 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+397,343,332,2019-12-12 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+398,344,333,2024-03-15 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+399,345,334,2018-06-23 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+400,346,335,2017-05-03 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+401,347,336,2022-04-24 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+402,348,337,2025-10-07 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+403,349,338,2025-02-17 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+404,350,339,2017-09-04 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+405,351,340,2019-01-26 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+406,352,267,2025-05-13 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+407,353,341,2024-11-22 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+408,354,342,2017-01-22 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+409,355,343,2018-04-28 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+410,356,344,2020-11-12 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+411,357,345,2016-03-25 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+412,358,346,2023-05-27 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+413,359,347,2026-07-04 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+414,360,348,2025-09-21 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+415,361,349,2015-07-16 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+416,362,350,2018-04-08 00:00:00+00,2026-01-04 15:41:56+00,APPROVED,30,35,Initial vendor onboarding
+417,362,662,2026-01-04 15:41:56+00,,APPROVED,21,35,Bank details updated per emailed request
+418,363,351,2022-08-07 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+419,364,352,2023-08-10 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+420,365,353,2015-10-09 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+421,366,354,2020-04-12 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+422,367,355,2015-12-08 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+423,368,356,2018-08-07 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+424,369,357,2021-01-23 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+425,370,358,2024-01-19 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+426,371,359,2017-08-26 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+427,372,311,2024-07-03 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+428,373,360,2026-07-14 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+429,374,361,2025-02-02 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+430,375,362,2016-01-02 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+431,376,363,2025-10-02 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+432,377,364,2025-04-13 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+433,378,365,2022-08-02 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+434,379,366,2026-05-18 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+435,380,367,2018-10-28 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+436,381,368,2018-02-03 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+437,382,369,2024-02-02 00:00:00+00,2026-04-14 13:04:47+00,APPROVED,28,36,Initial vendor onboarding
+438,382,661,2026-04-14 13:04:47+00,,APPROVED,25,36,Bank details updated per emailed request
+439,383,257,2023-05-12 00:00:00+00,2026-08-01 02:18:49+00,APPROVED,28,35,Initial vendor onboarding
+440,383,663,2026-08-01 02:18:49+00,,APPROVED,26,35,Bank details updated per emailed request
+441,384,370,2020-04-06 00:00:00+00,2025-10-21 12:07:56+00,APPROVED,31,35,Initial vendor onboarding
+442,384,634,2025-10-21 12:07:56+00,,APPROVED,21,36,Bank details updated per emailed request
+443,385,371,2020-10-01 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+444,386,372,2025-07-11 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+445,387,373,2015-01-29 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+446,388,374,2015-07-19 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+447,389,375,2018-06-24 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+448,390,376,2021-08-04 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+449,391,377,2025-07-16 00:00:00+00,2026-04-29 09:46:00+00,APPROVED,31,35,Initial vendor onboarding
+450,391,605,2026-04-29 09:46:00+00,,APPROVED,31,35,Vendor notified new bank details - verified by callback
+451,392,378,2026-02-05 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+452,393,379,2017-08-31 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+453,394,380,2025-02-07 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+454,395,381,2022-05-18 00:00:00+00,2025-08-24 12:40:13+00,APPROVED,31,36,Initial vendor onboarding
+455,395,653,2025-08-24 12:40:13+00,,APPROVED,25,35,Bank details updated per emailed request
+456,396,382,2022-04-07 00:00:00+00,,APPROVED,30,36,Initial vendor onboarding
+457,397,383,2024-04-13 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+458,398,384,2018-09-10 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+459,399,385,2025-01-06 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+460,400,386,2017-12-07 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+461,401,387,2020-04-27 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+462,402,388,2025-11-21 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+463,403,389,2016-04-16 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+464,404,390,2021-03-07 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+465,405,389,2024-10-21 00:00:00+00,2025-07-19 10:41:02+00,APPROVED,50,54,Initial vendor onboarding
+466,405,606,2025-07-19 10:41:02+00,,APPROVED,50,55,Vendor notified new bank details - verified by callback
+467,406,391,2023-02-08 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+468,407,392,2018-10-26 00:00:00+00,2025-07-09 08:59:59+00,APPROVED,50,54,Initial vendor onboarding
+469,407,642,2025-07-09 08:59:59+00,,APPROVED,40,54,Bank details updated per emailed request
+470,408,393,2020-02-01 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+471,409,394,2018-03-03 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+472,410,395,2022-09-17 00:00:00+00,2025-12-14 14:42:01+00,APPROVED,47,55,Initial vendor onboarding
+473,410,630,2025-12-14 14:42:01+00,,APPROVED,45,55,Bank details updated per emailed request
+474,411,396,2023-05-04 00:00:00+00,2026-03-09 11:50:58+00,APPROVED,49,55,Initial vendor onboarding
+475,411,625,2026-03-09 11:50:58+00,,APPROVED,45,54,Bank details updated per emailed request
+476,412,397,2021-06-02 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+477,413,398,2017-07-25 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+478,414,399,2019-05-27 00:00:00+00,2025-11-24 15:11:29+00,APPROVED,49,54,Initial vendor onboarding
+479,414,682,2025-11-24 15:11:29+00,,APPROVED,39,55,Bank details updated per emailed request
+480,415,400,2019-07-17 00:00:00+00,2026-09-02 11:12:43+00,APPROVED,48,54,Initial vendor onboarding
+481,415,620,2026-09-02 11:12:43+00,,APPROVED,43,55,Bank details updated per emailed request
+482,416,401,2017-01-01 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+483,417,402,2023-08-07 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+484,418,403,2020-11-19 00:00:00+00,2025-11-02 07:27:53+00,APPROVED,49,54,Initial vendor onboarding
+485,418,623,2025-11-02 07:27:53+00,,PENDING,42,,Bank details updated per emailed request
+486,419,404,2019-06-21 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+487,420,405,2017-02-23 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+488,421,406,2026-05-21 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+489,422,407,2018-08-05 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+490,423,408,2020-01-01 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+491,424,409,2018-12-10 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+492,425,410,2015-09-20 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+493,426,411,2017-10-25 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+494,427,412,2019-06-09 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+495,428,413,2015-05-21 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+496,429,414,2022-08-20 00:00:00+00,2025-05-19 11:24:09+00,APPROVED,48,54,Initial vendor onboarding
+497,429,607,2025-05-19 11:24:09+00,,APPROVED,48,54,Vendor notified new bank details - verified by callback
+498,430,415,2022-10-04 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+499,431,416,2022-01-10 00:00:00+00,2025-05-23 14:29:41+00,APPROVED,47,55,Initial vendor onboarding
+500,431,608,2025-05-23 14:29:41+00,,APPROVED,47,54,Vendor notified new bank details - verified by callback
+501,432,417,2018-09-13 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+502,433,418,2025-10-05 00:00:00+00,2026-07-14 14:16:18+00,APPROVED,50,54,Initial vendor onboarding
+503,433,646,2026-07-14 14:16:18+00,,PENDING,46,,Bank details updated per emailed request
+504,434,419,2016-12-04 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+505,435,420,2018-07-24 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+506,436,421,2020-10-31 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+507,437,422,2019-01-17 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+508,438,423,2025-11-02 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+509,439,424,2023-06-22 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+510,440,425,2023-02-11 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+511,441,426,2025-08-12 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+512,442,427,2020-09-02 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+513,443,428,2022-11-25 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+514,444,429,2019-02-23 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+515,445,430,2025-11-01 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+516,446,431,2015-10-21 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+517,447,432,2019-02-04 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+518,448,433,2025-07-20 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+519,449,434,2020-08-26 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+520,450,435,2026-05-11 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+521,451,436,2018-01-30 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+522,452,392,2019-02-15 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+523,453,437,2020-07-14 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+524,454,430,2017-10-20 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+525,455,438,2021-04-13 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+526,456,439,2020-09-20 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+527,457,440,2025-01-23 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+528,458,441,2018-07-25 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+529,459,442,2022-12-08 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+530,460,443,2015-03-25 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+531,461,444,2021-07-14 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+532,462,445,2015-06-29 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+533,463,446,2024-09-07 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+534,464,447,2017-10-13 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+535,465,448,2025-08-17 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+536,466,449,2025-09-12 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+537,467,450,2015-07-24 00:00:00+00,2026-06-20 10:52:30+00,APPROVED,49,55,Initial vendor onboarding
+538,467,656,2026-06-20 10:52:30+00,,APPROVED,46,55,Bank details updated per emailed request
+539,468,451,2018-05-08 00:00:00+00,2025-12-05 09:24:01+00,APPROVED,50,54,Initial vendor onboarding
+540,468,666,2025-12-05 09:24:01+00,,PENDING,40,,Bank details updated per emailed request
+541,469,452,2019-11-30 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+542,470,453,2026-02-10 00:00:00+00,2026-07-22 12:39:53+00,APPROVED,50,55,Initial vendor onboarding
+543,470,609,2026-07-22 12:39:53+00,,APPROVED,50,55,Vendor notified new bank details - verified by callback
+544,471,454,2016-10-04 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+545,472,455,2024-02-02 00:00:00+00,2026-09-12 06:25:06+00,APPROVED,49,55,Initial vendor onboarding
+546,472,610,2026-09-12 06:25:06+00,,APPROVED,49,54,Vendor notified new bank details - verified by callback
+547,473,456,2020-03-20 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+548,474,457,2022-10-13 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+549,475,458,2019-01-04 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+550,476,459,2022-03-19 00:00:00+00,2026-09-16 05:42:36+00,APPROVED,50,54,Initial vendor onboarding
+551,476,611,2026-09-16 05:42:36+00,,APPROVED,48,56,Vendor notified new bank details - verified by callback
+552,477,460,2025-02-20 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+553,478,461,2017-03-12 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+554,479,432,2026-07-30 00:00:00+00,2026-09-28 05:15:30+00,APPROVED,48,54,Initial vendor onboarding
+555,479,612,2026-09-28 05:15:30+00,,APPROVED,48,56,Vendor notified new bank details - verified by callback
+556,480,462,2021-10-12 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+557,481,463,2019-10-02 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+558,482,464,2022-06-25 00:00:00+00,2026-05-22 15:52:30+00,APPROVED,48,54,Initial vendor onboarding
+559,482,631,2026-05-22 15:52:30+00,,APPROVED,45,54,Bank details updated per emailed request
+560,483,465,2026-04-21 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+561,484,466,2021-01-29 00:00:00+00,2025-11-01 09:27:43+00,APPROVED,48,54,Initial vendor onboarding
+562,484,644,2025-11-01 09:27:43+00,,APPROVED,41,54,Bank details updated per emailed request
+563,485,467,2025-01-27 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+564,486,468,2025-09-21 00:00:00+00,2026-04-06 07:56:06+00,APPROVED,47,54,Initial vendor onboarding
+565,486,652,2026-04-06 07:56:06+00,,APPROVED,44,55,Bank details updated per emailed request
+566,487,469,2023-03-07 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+567,488,470,2023-03-12 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+568,489,471,2019-09-29 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+569,490,437,2016-03-18 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+570,491,472,2025-08-09 00:00:00+00,2026-02-05 12:06:39+00,APPROVED,47,54,Initial vendor onboarding
+571,491,681,2026-02-05 12:06:39+00,,APPROVED,44,55,Bank details updated per emailed request
+572,492,473,2019-04-22 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+573,493,474,2024-11-04 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+574,494,475,2026-04-11 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+575,495,476,2018-05-02 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+576,496,477,2020-08-09 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+577,497,478,2019-04-19 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+578,498,479,2024-04-02 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+579,499,480,2020-02-01 00:00:00+00,2026-01-17 13:27:32+00,APPROVED,48,55,Initial vendor onboarding
+580,499,613,2026-01-17 13:27:32+00,,APPROVED,50,55,Vendor notified new bank details - verified by callback
+581,500,481,2024-06-27 00:00:00+00,2026-06-03 13:57:53+00,APPROVED,49,54,Initial vendor onboarding
+582,500,636,2026-06-03 13:57:53+00,,APPROVED,46,55,Bank details updated per emailed request
+583,501,482,2023-04-12 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+584,502,483,2022-04-07 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+585,503,484,2016-06-07 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+586,504,485,2021-04-16 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+587,505,486,2021-08-19 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+588,506,487,2016-05-19 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+589,507,488,2016-06-09 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+590,508,489,2025-06-14 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+591,509,490,2024-06-19 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+592,510,491,2017-02-13 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+593,511,492,2024-03-10 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+594,512,493,2024-03-02 00:00:00+00,2026-05-28 11:32:34+00,APPROVED,47,54,Initial vendor onboarding
+595,512,624,2026-05-28 11:32:34+00,,PENDING,41,,Bank details updated per emailed request
+596,513,494,2026-01-13 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+597,514,495,2018-12-22 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+598,515,496,2016-05-14 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+599,516,497,2017-01-03 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+600,517,498,2017-03-31 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+601,518,499,2020-01-31 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+602,519,500,2026-05-16 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+603,520,501,2024-01-14 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+604,521,502,2017-10-18 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+605,522,503,2015-06-25 00:00:00+00,2025-10-31 08:30:42+00,APPROVED,49,54,Initial vendor onboarding
+606,522,614,2025-10-31 08:30:42+00,,APPROVED,47,54,Vendor notified new bank details - verified by callback
+607,523,504,2020-02-07 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+608,524,505,2023-08-04 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+609,525,506,2025-03-06 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+610,526,507,2026-05-25 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+611,527,508,2019-05-28 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+612,528,509,2022-12-08 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+613,529,510,2023-05-06 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+614,530,511,2020-10-02 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+615,531,512,2018-07-18 00:00:00+00,2026-02-11 09:54:27+00,APPROVED,47,54,Initial vendor onboarding
+616,531,675,2026-02-11 09:54:27+00,,APPROVED,41,55,Bank details updated per emailed request
+617,532,513,2025-12-24 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+618,533,514,2026-06-19 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+619,534,515,2017-11-04 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+620,535,516,2019-10-06 00:00:00+00,2026-09-12 09:13:59+00,APPROVED,49,54,Initial vendor onboarding
+621,535,615,2026-09-12 09:13:59+00,,APPROVED,48,56,Vendor notified new bank details - verified by callback
+622,536,517,2024-04-14 00:00:00+00,2025-11-11 17:43:01+00,APPROVED,48,55,Initial vendor onboarding
+623,536,672,2025-11-11 17:43:01+00,,APPROVED,46,55,Bank details updated per emailed request
+624,537,518,2025-08-10 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+625,538,519,2015-03-21 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+626,539,520,2021-07-02 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+627,540,480,2015-05-10 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+628,541,521,2024-03-27 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+629,542,522,2020-02-20 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+630,543,523,2024-05-11 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+631,544,524,2025-11-10 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+632,545,525,2025-01-28 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+633,546,526,2016-05-14 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+634,547,527,2022-04-27 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+635,548,528,2018-12-10 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+636,549,529,2020-08-24 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+637,550,530,2022-08-15 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+638,551,531,2016-02-22 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+639,552,532,2022-11-25 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+640,553,533,2017-11-06 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+641,554,534,2025-11-01 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+642,555,535,2026-03-05 00:00:00+00,2026-09-21 11:30:08+00,APPROVED,47,55,Initial vendor onboarding
+643,555,629,2026-09-21 11:30:08+00,,APPROVED,39,54,Bank details updated per emailed request
+644,556,536,2024-07-07 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+645,557,537,2026-04-13 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+646,558,522,2021-10-24 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+647,559,538,2022-01-04 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+648,560,539,2025-02-20 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+649,561,540,2017-05-11 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+650,562,541,2018-09-20 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+651,563,542,2017-09-30 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+652,564,543,2019-07-01 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+653,565,544,2026-04-15 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+654,566,545,2016-02-04 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+655,567,546,2016-07-03 00:00:00+00,2026-09-17 11:49:44+00,APPROVED,49,54,Initial vendor onboarding
+656,567,676,2026-09-17 11:49:44+00,,APPROVED,46,55,Bank details updated per emailed request
+657,568,547,2025-09-16 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+658,569,548,2017-07-18 00:00:00+00,2025-11-03 07:47:42+00,APPROVED,50,54,Initial vendor onboarding
+659,569,616,2025-11-03 07:47:42+00,,APPROVED,50,55,Vendor notified new bank details - verified by callback
+660,570,549,2023-09-27 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+661,571,550,2020-12-11 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+662,572,551,2018-02-03 00:00:00+00,2025-12-12 12:40:10+00,APPROVED,47,55,Initial vendor onboarding
+663,572,673,2025-12-12 12:40:10+00,,APPROVED,39,54,Bank details updated per emailed request
+664,573,552,2016-08-09 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+665,574,553,2015-01-04 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+666,575,554,2026-04-11 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+667,576,555,2025-07-24 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+668,577,556,2025-07-06 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+669,578,557,2025-09-12 00:00:00+00,2026-07-10 18:26:37+00,APPROVED,49,54,Initial vendor onboarding
+670,578,627,2026-07-10 18:26:37+00,,PENDING,41,,Bank details updated per emailed request
+671,579,558,2020-10-23 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+672,580,559,2023-09-07 00:00:00+00,2025-05-20 11:59:06+00,APPROVED,47,54,Initial vendor onboarding
+673,580,617,2025-05-20 11:59:06+00,,APPROVED,47,55,Vendor notified new bank details - verified by callback
+674,581,560,2020-04-08 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+675,582,561,2025-03-04 00:00:00+00,2026-05-21 11:25:52+00,APPROVED,50,55,Initial vendor onboarding
+676,582,639,2026-05-21 11:25:52+00,,APPROVED,43,54,Bank details updated per emailed request
+677,583,562,2019-03-13 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+678,584,563,2021-09-29 00:00:00+00,2026-07-01 16:49:39+00,APPROVED,47,54,Initial vendor onboarding
+679,584,618,2026-07-01 16:49:39+00,,APPROVED,48,55,Vendor notified new bank details - verified by callback
+680,585,564,2016-12-28 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+681,586,565,2024-08-12 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+682,587,566,2024-03-15 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+683,588,567,2022-03-31 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+684,589,568,2024-11-14 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+685,590,569,2021-01-09 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+686,591,570,2018-01-15 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+687,592,571,2024-09-05 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+688,593,572,2023-01-04 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+689,594,573,2024-08-22 00:00:00+00,2025-08-15 16:52:37+00,APPROVED,49,55,Initial vendor onboarding
+690,594,665,2025-08-15 16:52:37+00,,APPROVED,39,54,Bank details updated per emailed request
+691,595,574,2025-01-29 00:00:00+00,2026-03-14 10:45:57+00,APPROVED,47,54,Initial vendor onboarding
+692,595,645,2026-03-14 10:45:57+00,,PENDING,46,,Bank details updated per emailed request
+693,596,575,2016-12-15 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+694,597,576,2026-02-08 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+695,598,577,2026-07-26 00:00:00+00,2026-09-30 11:31:14+00,APPROVED,47,55,Initial vendor onboarding
+696,598,619,2026-09-30 11:31:14+00,,APPROVED,48,54,Vendor notified new bank details - verified by callback
+697,599,578,2020-02-28 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+698,600,579,2017-04-20 00:00:00+00,,APPROVED,49,55,Initial vendor onboarding
+699,601,580,2021-03-15 00:00:00+00,,APPROVED,10,17,Initial vendor onboarding
+700,602,12,2016-09-03 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+701,603,109,2026-07-04 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+702,604,244,2024-09-08 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+703,605,581,2019-07-25 00:00:00+00,2025-09-04 09:39:04+00,APPROVED,31,36,Initial vendor onboarding
+704,605,655,2025-09-04 09:39:04+00,,APPROVED,23,36,Bank details updated per emailed request
+705,606,582,2017-11-02 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+706,607,583,2016-06-28 00:00:00+00,,APPROVED,29,36,Initial vendor onboarding
+707,608,402,2024-02-21 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+708,609,480,2020-04-20 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+709,610,486,2021-08-26 00:00:00+00,,APPROVED,49,54,Initial vendor onboarding
+710,611,584,2022-09-10 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+711,612,547,2026-02-10 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+712,613,552,2016-11-20 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+713,614,337,2026-04-27 00:00:00+00,,APPROVED,29,35,Initial vendor onboarding
+714,615,67,2024-12-30 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+715,616,684,2026-05-01 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+716,617,685,2025-06-17 00:00:00+00,,APPROVED,31,36,Initial vendor onboarding
+717,618,78,2026-06-22 00:00:00+00,,APPROVED,12,17,Initial vendor onboarding
+718,619,391,2025-03-31 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+719,620,686,2025-03-04 00:00:00+00,,APPROVED,48,54,Initial vendor onboarding
+720,621,579,2025-11-07 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+721,622,477,2024-12-20 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+722,623,687,2026-01-24 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+723,624,688,2026-03-23 00:00:00+00,,APPROVED,9,17,Initial vendor onboarding
+724,625,394,2025-11-19 00:00:00+00,,APPROVED,50,54,Initial vendor onboarding
+725,626,70,2025-08-19 00:00:00+00,,APPROVED,11,17,Initial vendor onboarding
+726,627,689,2025-12-30 00:00:00+00,,APPROVED,48,55,Initial vendor onboarding
+727,628,690,2025-08-18 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+728,629,691,2026-05-02 00:00:00+00,,APPROVED,11,16,Initial vendor onboarding
+729,630,316,2026-09-13 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+730,631,692,2025-10-14 00:00:00+00,,APPROVED,47,55,Initial vendor onboarding
+731,632,283,2025-08-28 00:00:00+00,,APPROVED,28,36,Initial vendor onboarding
+732,633,530,2025-11-06 00:00:00+00,,APPROVED,47,54,Initial vendor onboarding
+733,634,223,2025-04-14 00:00:00+00,,APPROVED,28,35,Initial vendor onboarding
+734,635,693,2025-03-31 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding
+735,636,694,2026-05-02 00:00:00+00,,APPROVED,31,35,Initial vendor onboarding
+736,637,117,2025-12-07 00:00:00+00,,APPROVED,12,16,Initial vendor onboarding
+737,638,558,2025-12-02 00:00:00+00,,APPROVED,50,55,Initial vendor onboarding
+738,639,242,2025-01-01 00:00:00+00,,APPROVED,30,35,Initial vendor onboarding

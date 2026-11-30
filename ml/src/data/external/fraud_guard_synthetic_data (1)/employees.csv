@@ -1,0 +1,58 @@
+employee_id,company_id,employee_name,role,department,employee_status,approval_limit,approval_currency
+1,1,Maria Reyes,Accounts Payable,Finance,ACTIVE,,
+2,1,Maria Chen,Accounts Payable,Finance,ACTIVE,,
+3,1,Omar Patel,Accounts Payable,Finance,ACTIVE,,
+4,1,Priya Novak,Accounts Payable,Finance,ACTIVE,,
+5,1,Omar Rossi,Accounts Payable,Finance,ACTIVE,,
+6,1,Victor Nguyen,Accounts Payable,Finance,ACTIVE,,
+7,1,Priya Reyes,Accounts Payable,Finance,ACTIVE,,
+8,1,Lucas Khan,Accounts Payable,Finance,ACTIVE,,
+9,1,Amara Haddad,Procurement,Procurement,ACTIVE,,
+10,1,Hannah Chen,Procurement,Procurement,ACTIVE,,
+11,1,Maria Haddad,Procurement,Procurement,ACTIVE,,
+12,1,Mei Haddad,Procurement,Procurement,ACTIVE,,
+13,1,Lea Rossi,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+14,1,Lucas Dubois,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+15,1,Daniel Chen,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+16,1,Aisha Santos,Finance Manager,Finance,ACTIVE,100000.0,USD
+17,1,Nora Ivanov,Finance Manager,Finance,ACTIVE,100000.0,USD
+18,1,Omar Cruz,Finance Director,Finance,ACTIVE,1000000.0,USD
+19,1,Lucas Chen,Fraud Reviewer,Risk & Compliance,ACTIVE,,
+20,2,Maria Reyes,Accounts Payable,Finance,ACTIVE,,
+21,2,Maria Cruz,Accounts Payable,Finance,ACTIVE,,
+22,2,Kenji Rossi,Accounts Payable,Finance,ACTIVE,,
+23,2,Mateo Khan,Accounts Payable,Finance,ACTIVE,,
+24,2,Victor Okafor,Accounts Payable,Finance,ACTIVE,,
+25,2,Jun Cruz,Accounts Payable,Finance,ACTIVE,,
+26,2,Lucas Rossi,Accounts Payable,Finance,ACTIVE,,
+27,2,Kenji Santos,Accounts Payable,Finance,ACTIVE,,
+28,2,Mei Haddad,Procurement,Procurement,ACTIVE,,
+29,2,Lea Garcia,Procurement,Procurement,ACTIVE,,
+30,2,Priya Tanaka,Procurement,Procurement,ACTIVE,,
+31,2,Rafael Tanaka,Procurement,Procurement,ACTIVE,,
+32,2,Kenji Bauer,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+33,2,Nora Okafor,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+34,2,Sofia Ivanov,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+35,2,Maria Nguyen,Finance Manager,Finance,ACTIVE,100000.0,USD
+36,2,Hannah Kim,Finance Manager,Finance,ACTIVE,100000.0,USD
+37,2,Omar Garcia,Finance Director,Finance,ACTIVE,1000000.0,USD
+38,2,Nora Ivanov,Fraud Reviewer,Risk & Compliance,ACTIVE,,
+39,3,Jun Cruz,Accounts Payable,Finance,ACTIVE,,
+40,3,Tomas Rossi,Accounts Payable,Finance,ACTIVE,,
+41,3,Priya Silva,Accounts Payable,Finance,ACTIVE,,
+42,3,Priya Cruz,Accounts Payable,Finance,ACTIVE,,
+43,3,Mateo Cruz,Accounts Payable,Finance,ACTIVE,,
+44,3,Sofia Santos,Accounts Payable,Finance,ACTIVE,,
+45,3,Nora Reyes,Accounts Payable,Finance,ACTIVE,,
+46,3,Mei Haddad,Accounts Payable,Finance,ACTIVE,,
+47,3,Omar Haddad,Procurement,Procurement,ACTIVE,,
+48,3,Omar Mueller,Procurement,Procurement,ACTIVE,,
+49,3,Amara Dubois,Procurement,Procurement,ACTIVE,,
+50,3,Kenji Cruz,Procurement,Procurement,ACTIVE,,
+51,3,Jun Okafor,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+52,3,Lea Reyes,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+53,3,Mateo Kim,Finance Supervisor,Finance,ACTIVE,20000.0,USD
+54,3,Omar Tanaka,Finance Manager,Finance,ACTIVE,100000.0,USD
+55,3,Mateo Silva,Finance Manager,Finance,ACTIVE,100000.0,USD
+56,3,Rafael Mueller,Finance Director,Finance,ACTIVE,1000000.0,USD
+57,3,Priya Garcia,Fraud Reviewer,Risk & Compliance,ACTIVE,,
