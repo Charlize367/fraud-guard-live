@@ -162,34 +162,19 @@ def visualize_elbow_curve(inertias, k_range):
 
 
 
-def run_evaluation():
-    # 1. Load and prepare invoice data
+def run_evaluation(show_visualizations=False):
     processed_invoices = load_data()
-    kmeans_data = prepare_invoice_data(
-        processed_invoices=processed_invoices
-    )
+    kmeans_data = prepare_invoice_data(processed_invoices)
 
-    # 2. Select features
     X = select_features(kmeans_data=kmeans_data)
-
-    # 3. Handle missing values
     X_imputed, imputer = handle_missing_values(X=X)
-
-    # 4. Standardize features
     X_scaled, scaler = standardize_numerical_features(X=X_imputed)
 
-    # 5. Evaluate different cluster options
-    inertias, k_range, silhouette_scores = evaluate_cluster_options(
-        X=X_scaled
-    )
+    inertias, k_range, silhouette_scores = evaluate_cluster_options(X=X_scaled)
 
-    # 6. Visualize the elbow curve
-    visualize_elbow_curve(
-        inertias=inertias,
-        k_range=k_range
-    )
+    if show_visualizations:
+        visualize_elbow_curve(inertias, k_range)
 
-    # 7. Return evaluation results
     return {
         "kmeans_data": kmeans_data,
         "X_scaled": X_scaled,
@@ -276,6 +261,16 @@ def analyze_clusters(evaluation, final_model, assigned_invoices):
         "cluster_sizes": invoice_count,
         "cluster_profiles": cluster_profiles
     }
+
+def calculate_cluster_thresholds(assigned_invoices):
+    """Calculate the existing 95th-percentile anomaly threshold per cluster."""
+    thresholds = (
+        assigned_invoices
+        .groupby("cluster")["centroid_distance"]
+        .quantile(0.95)
+    )
+    return {int(cluster): float(threshold) for cluster, threshold in thresholds.items()}
+
 
 def identify_anomalies(assigned_invoices):
 

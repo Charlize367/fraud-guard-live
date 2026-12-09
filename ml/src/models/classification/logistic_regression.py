@@ -168,7 +168,7 @@ def standardize_features(X_train, X_test):
     X_train_scaled = scaler.fit_transform(X_train)
     X_test_scaled = scaler.transform(X_test)
 
-    return X_train_scaled, X_test_scaled
+    return X_train_scaled, X_test_scaled, scaler
 
 
 # 9. Train Logistic Regression
@@ -182,7 +182,8 @@ def train_model(X_train, y_train):
 # 10. Make predictions
 def predict(X_test, model):
     predictions = model.predict(X_test)
-    probabilities = model.predict_proba(X_test)[:, 1]
+    fraud_column = list(model.classes_).index(1)
+    probabilities = model.predict_proba(X_test)[:, fraud_column]
 
     return predictions, probabilities
 
@@ -246,7 +247,7 @@ def visualize_model(model, X_test_scaled, y_test):
     plt.show()
 
 # 12. Run pipeline
-def run_logistic_regression_pipeline():
+def run_logistic_regression_pipeline(show_visualizations=False):
 
     # 1. Load data
     processed_invoices = load_data()
@@ -270,7 +271,7 @@ def run_logistic_regression_pipeline():
     )
 
     # 7. Standardize features
-    X_train_scaled, X_test_scaled = standardize_features(
+    X_train_scaled, X_test_scaled, scaler = standardize_features(
         X_train_imputed, X_test_imputed
     )
 
@@ -283,11 +284,14 @@ def run_logistic_regression_pipeline():
     # 10. Evaluate model
     evaluation = evaluate_model(y_test, predictions)
 
-    visualize_model(model, X_test_scaled, y_test)
+    if show_visualizations:
+        visualize_model(model, X_test_scaled, y_test)
 
     return {
         "model": model,
         "imputer": imputer,
+        "scaler": scaler,
+        "feature_names": list(LOGISTIC_REGRESSION_FEATURES),
         "evaluation": evaluation,
         "predictions": predictions,
         "probabilities": probabilities,
